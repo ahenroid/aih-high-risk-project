@@ -1,6 +1,6 @@
 # aih-high-risk-project
 
-Scripts for **fine-tuning and evaluating vision–language models** on the [MIMIC-CXR-VQA](https://physionet.org/content/medical-cxr-vqa-dataset/) dataset used in this project.
+Scripts for **fine-tuning and evaluating vision–language models** on the [MIMIC-CXR-VQA](https://physionet.org/content/medical-cxr-vqa-dataset/) dataset.
 
 ## Scripts
 
@@ -9,7 +9,7 @@ Scripts for **fine-tuning and evaluating vision–language models** on the [MIMI
 | `mvqa-train.py` | LoRA fine-tuning of OctoMed-7B or base Qwen2.5-VL-7B-Instruct on rows from the VQA CSV, saving model checkpoints. |
 | `mvqa-test.py` | Run inference on validation examples, score predictions (F1 score and exact match), and write results to a CSV. |
 
-Both scripts expect the MIMIC-CXR-VQA and MIMIC-CRX-JPG datasets to be installed locally at `physionet.org/files/`. `mvqa-test.py` expects local snapshots of models under `models/`.
+Both scripts expect the MIMIC-CXR-VQA and MIMIC-CRX-JPG datasets to be installed locally at `physionet.org/files/`. Local snapshots of models should be included under `models/`.
 
 ## Usage
 

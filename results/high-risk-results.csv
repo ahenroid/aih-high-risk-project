@@ -1,0 +1,68 @@
+﻿Base Model F1 Score
+Model,[Average],View,Presence,Abormality,Location,Level,Type
+Qwen [Base Model],0.359,0.445,0.615,0.385,0.245,0.078,0.004
+OctoMed [Base Model],0.432,0.809,0.726,0.386,0.257,0.053,0.009
+DeepMedix [Baseline],0.695,0.992,0.87,0.636,0.671,0.554,0.185
+
+Base Model Exact Match
+Model,[Average],View,Presence,Abormality,Location,Level,Type
+Qwen [Base Model],0.312,0.39,0.615,0.337,0.057,0.064,0
+OctoMed [Base Model],0.351,0.51,0.726,0.319,0.075,0.034,0.006
+DeepMedix [Baseline],0.617,0.992,0.87,0.51,0.368,0.526,0.169
+
+MIMIC-CXR-VQA Question Difficulty
+Type,Moderate-Hard,Hard,Easy,Moderate-Easy
+[All],298,354,490,858
+View,1,1,90,149
+Presence,43,27,266,201
+Abnormality,94,90,127,187
+Location,124,1,7,148
+Level,33,93,0,140
+Type,3,142,0,33
+
+Trained Model F1 Score
+Model,Average,View,Presence,Abormality,Location,Level,Type
+Qwen [Trained],0.673,0.992,0.844,0.609,0.622,0.543,0.179
+OctoMed [Trained],0.539,0.718,0.728,0.498,0.603,0.317,0.073
+DeepMedix [Baseline],0.695,0.992,0.87,0.636,0.671,0.554,0.185
+
+Trained Model F1 Improvement
+Model,Average,View,Presence,Abormality,Location,Level,Type
+Qwen [Trained],0.314,0.547,0.229,0.224,0.377,0.465,0.175
+OctoMed [Trained],0.107,-0.091,0.002,0.112,0.346,0.264,0.064
+
+Trained Model ROUGE-1
+Model,[Average],View,Presence,Abormality,Location,Level,Type
+Qwen [Trained],0.009,0.007,0.006,0.007,0.026,0.006,0.005
+OctoMed [Trained],0.235,0.286,0.238,0.251,0.202,0.202,0.209
+Qwen [Base Model],0.314,0.336,0.34,0.261,0.332,0.335,0.29
+OctoMed [Base Model],0.323,0.36,0.349,0.274,0.326,0.345,0.295
+
+Reasoning-Trained Model F1 Score
+Model,[Average],View,Presence,Abormality,Location,Level,Type
+Qwen [Trained],0.683,0.992,0.844,0.619,0.652,0.546,0.214
+OctoMed [Trained],0.55,0.718,0.698,0.503,0.596,0.471,0.049
+DeepMedix [Baseline],0.695,0.992,0.87,0.636,0.671,0.554,0.185
+
+Reasoning-Trained Model F1 Improvement
+Model,Average,View,Presence,Abormality,Location,Level,Type
+Qwen [Trained],0.01,0,0,0.01,0.03,0.003,0.035
+OctoMed [Trained],0.011,0,-0.03,0.005,-0.007,0.154,-0.024
+
+Reasoning-Trained Model ROUGE-1
+Model,[Average],View,Presence,Abormality,Location,Level,Type
+Qwen [Trained],0.648,0.836,0.665,0.592,0.625,0.621,0.575
+OctoMed [Trained],0.23,0.291,0.224,0.237,0.231,0.178,0.223
+Qwen [Base Model],0.314,0.336,0.34,0.261,0.332,0.335,0.29
+OctoMed [Base Model],0.323,0.36,0.349,0.274,0.326,0.345,0.295
+
+Mixture-of-Experts Model F1 Score
+Model,[Average],View,Presence,Abormality,Location,Level,Type
+Qwen [MoE],0.693,0.994,0.847,0.621,0.672,0.575,0.235
+OctoMed [MoE],0.601,0.813,0.769,0.506,0.618,0.529,0.147
+DeepMedix [Baseline],0.695,0.992,0.87,0.636,0.671,0.554,0.185
+
+Mixture-of-Experts F1 Improvement
+Model,[Average],View,Presence,Abormality,Location,Level,Type
+Qwen [MoE],0.010,0.002,0.003,0.002,0.020,0.029,0.021
+OctoMed [MoE],0.051,0.095,0.071,0.003,0.022,0.058,0.098
